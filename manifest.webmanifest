@@ -2,7 +2,7 @@
   "name": "Portugal histórico",
   "short_name": "Portugal",
   "description": "Guia móvel de viagem: Nazaré, Batalha, Óbidos e Lisboa.",
-  "start_url": "./",
+  "start_url": "./portugal.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f3f6f3",
